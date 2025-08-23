@@ -2,7 +2,7 @@
 
 **Loan Management System** is a full-stack loan application management platform that allows users to apply for loans, upload documents, track application status, view sanction letters, and more. This repository contains the **Angular frontend**.
 
-> 🔗 **Backend Repo**: [Home_loan_Finance Backend](https://github.com/spuffyffets/Home_loan_Finance.git)  
+> 🔗 **Backend Repo**: [Home_loan_Finance Backend](https://github.com/sakshiathare/Home_Loan_Backend.git)  
 > 🔗 **Frontend Repo**: [Loan Management System Frontend](https://github.com/spuffyffets/loan-management-system.git)
 
 ---
@@ -28,8 +28,6 @@
 ---
 
 ## 📂 Project Structure (Frontend)
-
-## 📂 Project Structure
 
 ```bash
 loan-management-system/
@@ -61,8 +59,6 @@ loan-management-system/
          └── file-saver.d.ts
 
 
-```
-
 ## 🔧 Setup Instructions
 
 ### ✅ Prerequisites
@@ -90,8 +86,9 @@ ng serve --open
 
 
 ```bash
-git clone https://github.com/spuffyffets/Home_loan_Finance.git
-cd Home_loan_Finance
+git clone https://github.com/sakshiathare/Home_Loan_Backend.git
+cd Home_Loan_Backend
+
 
 ```
 - Open in IDE (Eclipse/IntelliJ/VSCode)
@@ -105,8 +102,4 @@ Database home_loan is created
 
 Spring Boot app runs on: http://localhost:8080/ (Check Port no:- in application.properties)
 
-## ✍️ Author
 
-Suchit Chaudhari
-📧 suchitchaudhari17@gmail.com"# Home_Loan_Frontend" 
-"# Home_Loan_Frontend" 
